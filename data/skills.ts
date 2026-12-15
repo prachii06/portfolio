@@ -6,7 +6,7 @@ export interface SkillCategory {
 export const SKILL_CATEGORIES: SkillCategory[] = [
   {
     category: "LANGUAGES",
-    items: ["Go", "C++", "Python", "SQL", "TypeScript", "JavaScript", "C#"],
+    items: ["Go", "Rust", "C++", "Python", "SQL", "TypeScript", "JavaScript", "C#"],
   },
   {
     category: "BACKEND & SYSTEMS",
@@ -17,9 +17,12 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
       "REST APIs",
       "WebSockets",
       "Kafka",
+      "NATS JetStream",
       "Redis",
       "Gin",
       ".NET",
+      "LangGraph",
+      "MCP SDK",
     ],
   },
   {
@@ -27,6 +30,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     items: [
       "AWS",
       "GCP",
+      "Cloudflare R2",
       "Docker",
       "Docker Compose",
       "Kubernetes",
@@ -41,11 +45,13 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     category: "DATABASES & OBSERVABILITY",
     items: [
       "PostgreSQL",
+      "pgvector",
       "Supabase",
       "MySQL",
       "MongoDB",
       "Prometheus",
       "Grafana",
+      "Langfuse",
     ],
   },
   {

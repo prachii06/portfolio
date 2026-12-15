@@ -8,53 +8,34 @@ export function Education() {
   return (
     <section
       id="education"
-      className="border-t border-[#1f1f1f] bg-[#050505] px-6 py-24 md:px-12 md:py-28"
+      className="border-t border-[#1F1F1F] bg-[#050505] px-6 py-24 md:px-10 md:py-32"
     >
-      <div className="mx-auto max-w-7xl">
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
-          <div className="lg:col-span-4">
-            <SectionLabel label="05 / EDUCATION" />
+      <div className="mx-auto max-w-6xl">
+        <SectionLabel label="04 / EDUCATION" />
+
+        <motion.div
+          initial={{ opacity: 0, y: 12 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-60px" }}
+          transition={{ duration: 0.45 }}
+          className="mt-8 flex flex-col justify-between gap-4 border-t border-[#1F1F1F] pt-8 sm:flex-row sm:items-baseline"
+        >
+          <div>
+            <h3 className="text-lg font-normal text-[#F5F5F5]">
+              {PROFILE.education.degree}
+            </h3>
+            <p className="mt-1 text-sm text-[#888888]">
+              {PROFILE.education.institution}
+            </p>
           </div>
 
-          <motion.div
-            initial={{ opacity: 0, y: 14 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-60px" }}
-            transition={{ duration: 0.5 }}
-            className="grid grid-cols-1 gap-10 lg:col-span-8 md:grid-cols-2"
-          >
-            <div className="border-t border-[#303030] pt-6">
-              <span className="font-mono text-xs uppercase tracking-[0.18em] text-[#A0A0A0]">
-                {PROFILE.education.period}
-              </span>
-              <h3 className="mt-2 text-lg font-normal text-[#F5F5F5]">
-                {PROFILE.education.institution}
-              </h3>
-              <p className="mt-1.5 text-sm text-[#A0A0A0]">
-                {PROFILE.education.degree}
-              </p>
-              <p className="mt-4 font-mono text-xs text-[#888888]">
-                GPA: {PROFILE.education.gpa}
-              </p>
-            </div>
-
-            <div className="border-t border-[#303030] pt-6">
-              <span className="font-mono text-xs uppercase tracking-[0.18em] text-[#A0A0A0]">
-                CERTIFICATIONS
-              </span>
-              <ul className="mt-3 space-y-3 text-sm text-[#A0A0A0]">
-                {PROFILE.certifications.map((cert) => (
-                  <li key={cert} className="flex items-start gap-3">
-                    <span className="mt-2 h-1 w-1 shrink-0 bg-[#666666]" />
-                    <span>{cert}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </motion.div>
-        </div>
+          <div className="sm:text-right">
+            <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#A0A0A0]">
+              {PROFILE.education.period} · GPA {PROFILE.education.gpa}
+            </span>
+          </div>
+        </motion.div>
       </div>
     </section>
   );
 }
-

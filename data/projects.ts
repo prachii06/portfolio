@@ -16,69 +16,10 @@ export interface ProjectItem {
 
 export const PROJECTS: ProjectItem[] = [
   {
-    id: "ledgerx",
+    id: "looma",
     number: "01",
-    shortTitle: "LedgerX",
-    title: "LedgerX — Real-Time Transaction Reconciliation Engine",
-    description:
-      "An event-driven transaction reconciliation system designed to identify missing, delayed, duplicate, and inconsistent financial events across payment services.",
-    technologies: [
-      "Go",
-      "Kafka",
-      "Redis",
-      "PostgreSQL",
-      "Next.js",
-      "WebSockets",
-      "Prometheus",
-      "Grafana",
-    ],
-    highlightsLabel: "Verified Achievements",
-    highlights: [
-      "Event processing benchmarked at approximately 1,000+ financial events/sec using k6.",
-      "Implemented at-least-once processing semantics.",
-      "Built an in-memory deduplication and sliding-window anomaly engine using Redis.",
-      "Implemented real-time monitoring of reconciliation drift and pipeline throughput.",
-    ],
-    architectureSummary:
-      "Kafka topic ingestion -> Go reconciliation workers -> Redis sliding-window deduplication -> PostgreSQL persistence -> WebSocket live telemetry & Prometheus/Grafana observability.",
-    // Replace with your actual repository URL
-    githubUrl: "https://github.com/your-github-username/ledgerx",
-    visualType: "ledgerx",
-  },
-  {
-    id: "cikitsa",
-    number: "02",
-    shortTitle: "Cikitsā",
-    title: "Cikitsā — Patient-Centric Longitudinal Health Record System",
-    description:
-      "A healthcare platform focused on longitudinal patient records, secure clinical workflows, and multilingual voice-agent capabilities.",
-    technologies: [
-      "Go",
-      "Gin",
-      "PostgreSQL",
-      "Supabase",
-      "Redis",
-      "Python",
-      "WebSockets",
-    ],
-    highlightsLabel: "Verified Work",
-    highlights: [
-      "Designed relational database structures across Doctor, Clinic, Patient, and Lab modules.",
-      "Implemented authentication and RBAC using JWT, bcrypt, and OTP verification.",
-      "Developed clinic onboarding with draft persistence and Redis caching.",
-      "Architecting a multilingual STT–LLM–TTS voice-agent pipeline.",
-    ],
-    architectureSummary:
-      "Go/Gin API & RBAC gateway -> PostgreSQL/Supabase FHIR-aligned schema + Redis draft cache -> Cascaded Python STT–LLM–TTS voice pipeline over WebSockets.",
-    // Replace with your actual repository URL
-    githubUrl: "https://github.com/your-github-username/cikitsa",
-    visualType: "cikitsa",
-  },
-  {
-    id: "kalaa",
-    number: "03",
-    shortTitle: "Kalaa",
-    title: "Kalaa — Autonomous Multi-Agent Brand & Content Pipeline",
+    shortTitle: "Looma",
+    title: "Looma — Distributed Multimodal Agentic Pipeline for Automated Visual Branding",
     status: "IN DEVELOPMENT",
     description:
       "A mobile-first, offline-first PWA designed to help independent service professionals transform ordinary work photographs into branded social content and shareable digital portfolios.",
@@ -106,9 +47,71 @@ export const PROJECTS: ProjectItem[] = [
     ],
     architectureSummary:
       "Next.js PWA (IndexedDB + Service Worker) -> Go API Gateway -> Cloudflare R2 + NATS JetStream -> Rust media worker & Python LangGraph/MCP agents -> PostgreSQL + pgvector.",
-    // Replace with your actual repository URL
-    githubUrl: "https://github.com/your-github-username/kalaa",
+    // Replace with your actual repository and website URLs
+    githubUrl: "https://github.com/prachii06/looma",
+    liveDemoUrl: "https://looma.prachi.dev",
     visualType: "kalaa",
+  },
+  {
+    id: "cikitsa",
+    number: "02",
+    shortTitle: "Cikitsā",
+    title: "Cikitsā — Patient-Centric Longitudinal Health Record System",
+    status: "IN DEVELOPMENT",
+    description:
+      "A healthcare platform focused on longitudinal patient records, secure clinical workflows, and multilingual voice-agent capabilities.",
+    technologies: [
+      "Go",
+      "Gin",
+      "PostgreSQL",
+      "Supabase",
+      "Redis",
+      "Python",
+      "WebSockets",
+    ],
+    highlightsLabel: "Verified Work",
+    highlights: [
+      "Designed relational database structures across Doctor, Clinic, Patient, and Lab modules.",
+      "Implemented authentication and RBAC using JWT, bcrypt, and OTP verification.",
+      "Developed clinic onboarding with draft persistence and Redis caching.",
+      "Architecting a multilingual STT–LLM–TTS voice-agent pipeline.",
+    ],
+    architectureSummary:
+      "Go/Gin API & RBAC gateway -> PostgreSQL/Supabase FHIR-aligned schema + Redis draft cache -> Cascaded Python STT–LLM–TTS voice pipeline over WebSockets.",
+    // Replace with your actual repository and website URLs
+    githubUrl: "https://github.com/harshilpatel05/cikitsa",
+    liveDemoUrl: "https://cikitsa.in",
+    visualType: "cikitsa",
+  },
+  {
+    id: "ledgerx",
+    number: "03",
+    shortTitle: "LedgerX",
+    title: "LedgerX — Real-Time Transaction Reconciliation Engine",
+    description:
+      "An event-driven transaction reconciliation system designed to identify missing, delayed, duplicate, and inconsistent financial events across payment services.",
+    technologies: [
+      "Go",
+      "Kafka",
+      "Redis",
+      "PostgreSQL",
+      "Next.js",
+      "WebSockets",
+      "Prometheus",
+      "Grafana",
+    ],
+    highlightsLabel: "Verified Achievements",
+    highlights: [
+      "Event processing benchmarked at approximately 1,000+ financial events/sec using k6.",
+      "Implemented at-least-once processing semantics.",
+      "Built an in-memory deduplication and sliding-window anomaly engine using Redis.",
+      "Implemented real-time monitoring of reconciliation drift and pipeline throughput.",
+    ],
+    architectureSummary:
+      "Kafka topic ingestion -> Go reconciliation workers -> Redis sliding-window deduplication -> PostgreSQL persistence -> WebSocket live telemetry & Prometheus/Grafana observability.",
+    // Replace with your actual repository URL
+    githubUrl: "https://github.com/prachii06/LedgerX",
+    visualType: "ledgerx",
   },
   {
     id: "stackit",
@@ -127,8 +130,7 @@ export const PROJECTS: ProjectItem[] = [
     architectureSummary:
       "GitHub Actions CI/CD -> Docker image build & ECR push -> Terraform AWS VPC/RDS/ECR/S3 provisioning -> Ansible EC2 configuration & deployment.",
     // Replace with your actual repository URL
-    githubUrl: "https://github.com/your-github-username/stackit",
+    githubUrl: "https://github.com/prachii06/StackIT",
     visualType: "stackit",
   },
 ];
-
