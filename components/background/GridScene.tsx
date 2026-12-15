@@ -44,11 +44,11 @@ export default function GridScene() {
     >
       <Canvas
         dpr={[1, 1.5]}
-        camera={{ position: [0, 0, 5], fov: 60, near: 0.1, far: 100 }}
+        camera={{ position: [0, 3.2, 10], fov: 50, near: 0.1, far: 100 }}
         gl={{ antialias: true, alpha: true, powerPreference: "high-performance" }}
       >
         <color attach="background" args={["#050505"]} />
-        <fog attach="fog" args={["#050505", 12, 48]} />
+        <fog attach="fog" args={["#050505", 10, 34]} />
         <PerspectiveGrid
           isMobile={isMobile}
           reducedMotion={reducedMotion}
