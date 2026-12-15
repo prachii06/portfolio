@@ -8,7 +8,7 @@ export function Projects() {
   return (
     <section
       id="projects"
-      className="border-t border-[#1F1F1F] bg-[#050505] px-6 py-24 md:px-10 md:py-32"
+      className="border-t border-[#1F1F1F] bg-[#050505] px-6 py-14 md:px-10 md:py-16"
     >
       <div className="mx-auto max-w-6xl">
         <div className="mb-14 flex flex-col justify-between gap-4 md:flex-row md:items-end">

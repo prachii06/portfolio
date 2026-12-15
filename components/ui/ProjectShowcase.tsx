@@ -16,7 +16,7 @@ export function ProjectShowcase({ project, index }: ProjectShowcaseProps) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-60px" }}
       transition={{ duration: 0.5, delay: index * 0.05 }}
-      className="py-12 md:py-16"
+      className="group -mx-4 px-4 py-12 transition-colors duration-300 hover:bg-[#080808] md:-mx-6 md:px-6 md:py-16"
     >
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-12">
         {/* Left column: Number, Title, Status, Tech, Link */}
@@ -40,7 +40,7 @@ export function ProjectShowcase({ project, index }: ProjectShowcaseProps) {
             {project.technologies.map((tech) => (
               <span
                 key={tech}
-                className="border border-[#242424] px-2.5 py-1 font-mono text-[11px] text-[#A0A0A0]"
+                className="border border-[#242424] px-2.5 py-1 font-mono text-[11px] text-[#A0A0A0] transition-colors duration-200 group-hover:border-[#353535] group-hover:text-[#D4D4D4]"
               >
                 {tech}
               </span>

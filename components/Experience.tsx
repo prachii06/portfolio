@@ -8,7 +8,7 @@ export function Experience() {
   return (
     <section
       id="experience"
-      className="border-t border-[#1F1F1F] bg-[#050505] px-6 py-24 md:px-10 md:py-32"
+      className="border-t border-[#1F1F1F] bg-[#050505] px-6 py-14 md:px-10 md:py-16"
     >
       <div className="mx-auto max-w-6xl">
         <SectionLabel label="02 / EXPERIENCE" />
@@ -24,7 +24,7 @@ export function Experience() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-40px" }}
               transition={{ duration: 0.45, delay: index * 0.06 }}
-              className="grid grid-cols-1 gap-4 py-8 lg:grid-cols-12 lg:gap-8"
+              className="group -mx-4 grid grid-cols-1 gap-4 px-4 py-8 transition-colors duration-300 hover:bg-[#080808] lg:-mx-6 lg:grid-cols-12 lg:gap-8 lg:px-6"
             >
               <div className="lg:col-span-3">
                 <span className="font-mono text-xs uppercase tracking-[0.14em] text-[#A0A0A0]">

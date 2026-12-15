@@ -10,7 +10,7 @@ export function Contact() {
   return (
     <section
       id="contact"
-      className="border-t border-[#1F1F1F] bg-[#050505] px-6 py-24 md:px-10 md:py-32"
+      className="border-t border-[#1F1F1F] bg-[#050505] px-6 py-14 md:px-10 md:py-16"
     >
       <div className="mx-auto max-w-6xl">
         <SectionLabel label="06 / CONTACT" />

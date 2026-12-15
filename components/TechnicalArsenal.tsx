@@ -8,7 +8,7 @@ export function TechnicalArsenal() {
   return (
     <section
       id="technologies"
-      className="border-t border-[#1F1F1F] bg-[#050505] px-6 py-24 md:px-10 md:py-32"
+      className="border-t border-[#1F1F1F] bg-[#050505] px-6 py-14 md:px-10 md:py-16"
     >
       <div className="mx-auto max-w-6xl">
         <SectionLabel label="03 / TECHNOLOGIES" />
@@ -34,8 +34,15 @@ export function TechnicalArsenal() {
                   {group.category}
                 </h3>
               </div>
-              <div className="text-sm leading-relaxed text-[#A0A0A0] sm:col-span-8">
-                {group.items.join(" · ")}
+              <div className="flex flex-wrap gap-2 sm:col-span-8">
+                {group.items.map((item) => (
+                  <span
+                    key={item}
+                    className="border border-[#1F1F1F] px-2.5 py-1 font-mono text-[11px] text-[#A0A0A0] transition-colors duration-200 hover:border-[#F5F5F5] hover:text-[#F5F5F5]"
+                  >
+                    {item}
+                  </span>
+                ))}
               </div>
             </motion.div>
           ))}
